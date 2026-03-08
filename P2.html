@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 2 - Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pertemuan.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Styling khusus untuk flipbook embed */
+        .flipbook-embed-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        
+        .flipbook-embed-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .flipbook-embed-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .flipbook-embed-header h2 {
+            font-size: 2.5rem;
+            color: #2d3748;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .flipbook-embed-header p {
+            font-size: 1.1rem;
+            color: #4a5568;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .flipbook-wrapper-embed {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .flipbook-iframe-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 75%; /* Aspect ratio 4:3 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #f7fafc;
+        }
+        
+        .flipbook-iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .flipbook-info {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 15px;
+            color: white;
+        }
+        
+        .info-item {
+            text-align: center;
+        }
+        
+        .info-item .icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .info-item strong {
+            display: block;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        
+        .info-item span {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .flipbook-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .action-btn {
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1rem;
+        }
+        
+        .action-btn-primary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+        
+        .action-btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(240, 147, 251, 0.4);
+        }
+        
+        .action-btn-secondary {
+            background: white;
+            color: #f5576c;
+            border: 2px solid #f5576c;
+        }
+        
+        .action-btn-secondary:hover {
+            background: #f5576c;
+            color: white;
+        }
+        
+        .action-btn-external {
+            background: #48bb78;
+            color: white;
+        }
+        
+        .action-btn-external:hover {
+            background: #38a169;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(72, 187, 120, 0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .flipbook-embed-header h2 {
+                font-size: 2rem;
+            }
+            
+            .flipbook-info {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .flipbook-wrapper-embed {
+                padding: 20px;
+            }
+            
+            .flipbook-iframe-container {
+                padding-bottom: 120%; /* Adjust for mobile */
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo" >
+                        <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                            <path d="M25 10L30 20H20L25 10Z" fill="currentColor"/>
+                            <circle cx="25" cy="30" r="5" fill="currentColor"/>
+                        </svg>
+                        <span>E-Modul Interaktif Berbasis Realistic Mathematics Education</span>
+                    </div>
+                </div>
+                
+                <nav class="nav-menu" id="navMenu">
+    <button class="close-menu" id="closeMenu">✕</button>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li class="dropdown">
+            <a href="#" class="dropdown-toggle">Pertemuan ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="P1.html">Pertemuan 1</a></li>
+                <li><a href="P2.html" class="active">Pertemuan 2</a></li>
+            </ul>
+        </li>
+        <li><a href="quis.html">Kuis</a></li>
+        <li><a href="petunjuk.html">Petunjuk</a></li>
+    </ul>
+</nav>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Beranda</a> / <span>Pertemuan 2</span>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="page-hero hero-pertemuan2">
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="hero-badge">🚀 Pertemuan 2</div>
+                <h1>Deret Aritmatika</h1>
+                <p>Mempelajari deret aritmatika membantu kita memahami cara menjumlahkan suku-suku dari suatu barisan yang memiliki selisih tetap. Konsep ini melatih kemampuan berpikir sistematis serta sangat bermanfaat dalam menyelesaikan berbagai permasalahan sehari-hari.
+</p>
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <span class="icon">⏰</span>
+                        <span>Durasi: 3x45'</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="icon">📖</span>
+                        <span>32 Halaman</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="icon">🎯</span>
+                        <span>Kelas: XI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flipbook Embed Section -->
+    <section class="flipbook-embed-section">
+        <div class="flipbook-embed-container">
+            <div class="flipbook-embed-header">
+                <h2>📖 Materi Pembelajaran Interaktif</h2>
+                <p>Nikmati pengalaman membaca yang lebih interaktif dengan flipbook digital kami</p>
+            </div>
+
+            <div class="flipbook-wrapper-embed">
+                <div class="flipbook-iframe-container">
+                    <iframe 
+                        src="https://heyzine.com/flip-book/c8899fd9f7.html" 
+                        allowfullscreen
+                        allow="fullscreen"
+                        title="Materi Pertemuan 2 - Learning Hub">
+                    </iframe>
+                </div>
+                
+                <div class="flipbook-info">
+                    <div class="info-item">
+                        <span class="icon">📄</span>
+                        <strong>32 Halaman</strong>
+                        <span>Materi Lengkap</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🔄</span>
+                        <strong>Flip Interaktif</strong>
+                        <span>Navigasi Mudah</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📱</span>
+                        <strong>Responsif</strong>
+                        <span>Semua Perangkat</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🔍</span>
+                        <strong>Zoom</strong>
+                        <span>Detail Jelas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flipbook-actions">
+                <a href="https://heyzine.com/flip-book/c8899fd9f7.html" target="_blank" class="action-btn action-btn-external">
+                    <span>🔗</span>
+                    Buka Fullscreen
+                </a>
+                <a href="P1.html" class="action-btn action-btn-secondary">
+                    <span>⬅️</span>
+                    Kembali ke Pertemuan 1
+                </a>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>E-Modul Interaktif Berbasis RME</h3>
+                    <p>Platform pembelajaran mudah dan menyenangkan.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>📧 juanobed016@gmail.com</li>
+                        <li>📱 +62 852-1597-3862</li>
+                        <li>📍 Ambon, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Juanobed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.add('active');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            navMenu.classList.remove('active');
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Dropdown menu
+        const dropdownToggle = document.querySelector('.dropdown-toggle');
+        const dropdown = document.querySelector('.dropdown');
+
+        if (dropdownToggle) {
+            dropdownToggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                dropdown.classList.toggle('active');
+            });
+        }
+    </script>
+</body>
+</html>

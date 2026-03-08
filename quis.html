@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 1 - Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo" >
+                        <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                            <path d="M25 10L30 20H20L25 10Z" fill="currentColor"/>
+                            <circle cx="25" cy="30" r="5" fill="currentColor"/>
+                        </svg>
+                        <span>E-Modul Interaktif Berbasis Realistic Mathematics Education</span>
+                    </div>
+                </div>
+                
+                <nav class="nav-menu" id="navMenu">
+    <button class="close-menu" id="closeMenu">✕</button>
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li class="dropdown">
+            <a href="#" class="dropdown-toggle">Pertemuan ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="P1.html">Pertemuan 1</a></li>
+                <li><a href="P2.html">Pertemuan 2</a></li>
+            </ul>
+        </li>
+        <li><a href="quis.html" class="active">Kuis</a></li>
+        <li><a href="petunjuk.html">Petunjuk</a></li>
+    </ul>
+</nav>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+       <!-- Quiz Section -->
+    <section class="quiz-section" id="quiz">
+        <div class="container">
+            <div class="quiz-content">
+                <div class="quiz-text">
+                    <h2 class="section-title">Belajar Sambil Bermain</h2>
+                    <h2 class="section-subtitle">Latihan Soal Sambil Bermain Akan Membuat Pengalaman Belajarmu Menjadi Lebih Menyenangkan!</h2>
+                </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Don't Look Down</h3>
+                    <p>Kuis Barisan Aritmatika</p>
+                    <a href="https://www.gimkit.com/join/69a628da6847bc28dad66217" class="btn btn-primary">Mulai</a>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💡</div>
+                    <h3>Farmchain</h3>
+                    <p>Kuis Deret Aritmatika</p>
+                    <a href="https://www.gimkit.com/join/69a62ec36b2a4918e7a6d3f9" class="btn btn-primary">Mulai</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>E-Modul Interaktif Berbasis RME</h3>
+                    <p>Platform pembelajaran mudah dan menyenangkan.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>📧 juanobed016@gmail.com</li>
+                        <li>📱 +62 852-1597-3862</li>
+                        <li>📍 Ambon, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Juanobed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.add('active');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            navMenu.classList.remove('active');
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Dropdown menu
+        const dropdownToggle = document.querySelector('.dropdown-toggle');
+        const dropdown = document.querySelector('.dropdown');
+
+        if (dropdownToggle) {
+            dropdownToggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                dropdown.classList.toggle('active');
+            });
+        }
+    </script>
+</body>
+</head>
+</html>

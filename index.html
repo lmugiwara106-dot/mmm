@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Hub - Portal Pembelajaran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo" >
+                        <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                            <path d="M25 10L30 20H20L25 10Z" fill="currentColor"/>
+                            <circle cx="25" cy="30" r="5" fill="currentColor"/>
+                        </svg>
+                        <span>E-Modul Interaktif Berbasis Realistic Mathematics Education</span>
+                    </div>
+                </div>
+                
+                <nav class="nav-menu" id="navMenu">
+    <button class="close-menu" id="closeMenu">✕</button>
+    <ul>
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li class="dropdown">
+            <a href="#" class="dropdown-toggle">Pertemuan ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="P1.html">Pertemuan 1</a></li>
+                <li><a href="P2.html">Pertemuan 2</a></li>
+            </ul>
+        </li>
+        <li><a href="quis.html">Kuis</a></li>
+        <li><a href="petunjuk.html">Petunjuk</a></li>
+    </ul>
+</nav>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Selamat Datang di</h1> 
+                <h1 <span class="gradient-text">E-Modul Interaktif</span></h1>
+                <p class="hero-subtitle">Media Pembelajaran Berbasis Realistic Mathematics Education (RME) Pada Materi Barisan dan Deret Aritmatika</p>
+                <div class="hero-buttons">
+                    <a href="P1.html" class="btn btn-primary">Mulai Belajar</a>
+                    <a href="#about" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pertemuan Cards Section -->
+    <section class="pertemuan-section" id="pertemuan">
+        <div class="container">
+            <h2 class="section-title">Jadwal Pertemuan</h2>
+            <div class="cards-grid">
+                <div class="card" id="pertemuan1">
+                    <div class="card-icon">📚</div>
+                    <h3>Pertemuan 1</h3>
+                    <p class="card-date">Barisan Aritmatika</p>
+                    <ul class="card-list">
+                        <li>✓ Mengidentifikasi sifat atau ciri-ciri barisan aritmatika</li>
+                        <li>✓ Menentukan rumus umum suku ke-n barisan aritmatika</li>
+                        <li>✓ Menyelesaikan masalah yang terkait dengan barisan aritmatika</li>
+                    </ul>
+                    <button class="btn btn-card" onclick="window.location.href='P1.html'">Lihat Detail</button>
+                </div>
+                
+                <div class="card" id="pertemuan2">
+                    <div class="card-icon">🚀</div>
+                    <h3>Pertemuan 2</h3>
+                    <p class="card-date">Deret Aritmatika</p>
+                    <ul class="card-list">
+                        <li>✓ Mengidentifikasi sifat atau ciri-ciri deret aritmatika</li>
+                        <li>✓ Menentukan rumus umum jumlah suku ke-n deret aritmatika</li>
+                        <li>✓ Menyelesaikan masalah yang terkait dengan deret aritmatika</li>
+                    </ul>
+                    <button class="btn btn-card" onclick="window.location.href='P2.html'">Lihat Detail</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Tentang E-Modul Kami</h2>
+                    <p style="text-align: justify;">E-Modul interaktif merupakan media pembelajaran interaktif berbasis Realistic Mathematics Education (RME) yang dirancang untuk memberikan pengalaman belajar matematika yang bermakna dan kontekstual. E-Modul ini mengintegrasikan teknologi pembelajaran modern dengan pendekatan RME yang menekankan keterkaitan konsep matematika dengan situasi nyata dalam kehidupan sehari-hari.</p>
+                    <p style="text-align: justify;">Melalui aktivitas interaktif, permasalahan kontekstual, serta visualisasi yang menarik, peserta didik diarahkan untuk membangun pemahaman konsep secara mandiri dan bertahap. Materi disusun secara sistematis, mudah diakses, dan selalu diperbarui sesuai dengan kebutuhan kurikulum.</p>
+                    <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" rx="20" fill="url(#gradient1)"/>
+                            <circle cx="200" cy="150" r="80" fill="white" opacity="0.2"/>
+                            <circle cx="200" cy="150" r="60" fill="white" opacity="0.3"/>
+                            <path d="M200 90L220 130H180L200 90Z" fill="white"/>
+                            <rect x="150" y="140" width="100" height="80" rx="5" fill="white" opacity="0.4"/>
+                            <defs>
+                                <linearGradient id="gradient1" x1="0" y1="0" x2="400" y2="300">
+                                    <stop offset="0%" style="stop-color:#667eea"/>
+                                    <stop offset="100%" style="stop-color:#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Section Stats: Like & Visitor Counter -->
+<section id="stats" class="stats-section">
+    <div class="container">
+        
+        <h2 class="section-title">📊 Statistik Website</h2>
+        <p class="section-subtitle">Terima kasih telah menjadi bagian dari komunitas belajar kami!</p>
+        
+        <div class="stats-wrapper">
+            
+            <!-- Visitor Counter -->
+            <div class="stat-box visitor-box">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-content">
+                    <h3>Total Pengunjung</h3>
+                    <div class="stat-number" id="visitorCount">0</div>
+                    <p class="stat-label">Orang telah mengunjungi</p>
+                </div>
+                <div class="stat-decoration">👥</div>
+            </div>
+
+            <!-- Like Counter -->
+            <div class="stat-box like-box">
+                <div class="stat-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="stat-content">
+                    <h3>Total Suka</h3>
+                    <div class="stat-number" id="likeCount">0</div>
+                    <p class="stat-label">Orang menyukai e-modul ini</p>
+                </div>
+                <div class="stat-decoration">❤️</div>
+            </div>
+
+            <!-- Like Button -->
+            <div class="stat-box action-box">
+                <div class="action-content">
+                    <h3>Suka dengan E-Modul Ini?</h3>
+                    <p>Berikan dukunganmu dengan menekan tombol suka!</p>
+                    <button id="likeBtn" class="btn-like-main" onclick="addLike()">
+                        <i class="far fa-heart"></i>
+                        <span id="likeText">Suka</span>
+                    </button>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Heart Burst Container -->
+        <div id="heartBurst"></div>
+        
+    </div>
+</section>
+
+<script>
+    // ==========================================
+// VISITOR COUNTER
+// ==========================================
+
+function updateVisitorCount() {
+    const today = new Date().toDateString();
+    const lastVisit = localStorage.getItem('lastVisit');
+    
+    if (lastVisit !== today) {
+        let totalVisitors = parseInt(localStorage.getItem('totalVisitors') || 0);
+        totalVisitors++;
+        localStorage.setItem('totalVisitors', totalVisitors);
+        localStorage.setItem('lastVisit', today);
+    }
+    
+    const count = localStorage.getItem('totalVisitors') || 0;
+    const visitorElement = document.getElementById('visitorCount');
+    if (visitorElement) {
+        animateCounter('visitorCount', 0, parseInt(count), 2000);
+    }
+}
+
+function animateCounter(elementId, start, end, duration) {
+    const element = document.getElementById(elementId);
+    if (!element) return;
+    
+    const range = end - start;
+    const increment = range / (duration / 16);
+    let current = start;
+    
+    const timer = setInterval(() => {
+        current += increment;
+        if (current >= end) {
+            element.textContent = end;
+            clearInterval(timer);
+        } else {
+            element.textContent = Math.floor(current);
+        }
+    }, 16);
+}
+
+// ==========================================
+// LIKE SYSTEM (TANPA UNLIKE)
+// ==========================================
+
+// Inisialisasi saat halaman load
+window.addEventListener('DOMContentLoaded', function() {
+    console.log('Page loaded, initializing stats...');
+    updateVisitorCount();
+    updateLikeDisplay();
+    
+    // Test apakah elemen ada
+    const likeBtn = document.getElementById('likeBtn');
+    const likeCount = document.getElementById('likeCount');
+    console.log('Like button:', likeBtn);
+    console.log('Like count:', likeCount);
+});
+
+function addLike() {
+    console.log('addLike function called');
+    
+    const likeBtn = document.getElementById('likeBtn');
+    const likeText = document.getElementById('likeText');
+    const likeIcon = likeBtn ? likeBtn.querySelector('i') : null;
+    
+    if (!likeBtn) {
+        console.error('Like button not found!');
+        return;
+    }
+    
+    let hasLiked = localStorage.getItem('userLiked') === 'true';
+    console.log('Has liked before:', hasLiked);
+    
+    if (hasLiked) {
+        console.log('User already liked');
+        alert('Anda sudah memberikan suka sebelumnya! 😊');
+        return;
+    }
+    
+    // Tambah count
+    let count = parseInt(localStorage.getItem('likeCount') || 0);
+    count++;
+    console.log('New like count:', count);
+    
+    // Simpan ke localStorage
+    localStorage.setItem('userLiked', 'true');
+    localStorage.setItem('likeCount', count);
+    
+    // Update tampilan button
+    likeBtn.classList.add('liked');
+    if (likeIcon) {
+        likeIcon.classList.remove('far');
+        likeIcon.classList.add('fas');
+    }
+    if (likeText) {
+        likeText.textContent = 'Disukai';
+    }
+    
+    // Animasi hati terbang
+    createFloatingHearts(likeBtn);
+    
+    // Update display
+    updateLikeDisplay();
+    
+    console.log('Like successful!');
+}
+
+function updateLikeDisplay() {
+    const likeBtn = document.getElementById('likeBtn');
+    const likeCount = document.getElementById('likeCount');
+    const likeText = document.getElementById('likeText');
+    
+    console.log('Updating like display...');
+    
+    if (!likeBtn) {
+        console.error('Like button element not found');
+        return;
+    }
+    
+    if (!likeCount) {
+        console.error('Like count element not found');
+        return;
+    }
+    
+    const likeIcon = likeBtn.querySelector('i');
+    let hasLiked = localStorage.getItem('userLiked') === 'true';
+    let count = parseInt(localStorage.getItem('likeCount') || 0);
+    
+    console.log('Current like count:', count);
+    console.log('User has liked:', hasLiked);
+    
+    // Update counter dengan animasi
+    animateCounter('likeCount', 0, count, 2000);
+    
+    // Update button state
+    if (hasLiked) {
+        likeBtn.classList.add('liked');
+        if (likeIcon) {
+            likeIcon.classList.remove('far');
+            likeIcon.classList.add('fas');
+        }
+        if (likeText) {
+            likeText.textContent = 'Disukai';
+        }
+    } else {
+        likeBtn.classList.remove('liked');
+        if (likeIcon) {
+            likeIcon.classList.remove('fas');
+            likeIcon.classList.add('far');
+        }
+        if (likeText) {
+            likeText.textContent = 'Suka';
+        }
+    }
+}
+
+function createFloatingHearts(button) {
+    if (!button) return;
+    
+    const rect = button.getBoundingClientRect();
+    let heartBurst = document.getElementById('heartBurst');
+    
+    // Buat container jika belum ada
+    if (!heartBurst) {
+        heartBurst = document.createElement('div');
+        heartBurst.id = 'heartBurst';
+        document.body.appendChild(heartBurst);
+    }
+    
+    // Buat 10 hati terbang
+    for (let i = 0; i < 10; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('floating-heart');
+        heart.innerHTML = '❤️';
+        
+        const randomX = (Math.random() - 0.5) * 120;
+        const randomDelay = Math.random() * 0.3;
+        
+        heart.style.left = rect.left + rect.width/2 + randomX + 'px';
+        heart.style.top = rect.top + window.scrollY + 'px';
+        heart.style.animationDelay = randomDelay + 's';
+        
+        heartBurst.appendChild(heart);
+        
+        // Hapus setelah animasi selesai
+        setTimeout(() => {
+            if (heart.parentNode) {
+                heart.parentNode.removeChild(heart);
+            }
+        }, 2000 + (randomDelay * 1000));
+    }
+}
+
+// ==========================================
+// RESET FUNCTION (untuk testing)
+// ==========================================
+
+function resetLikes() {
+    localStorage.removeItem('userLiked');
+    localStorage.removeItem('likeCount');
+    console.log('Likes reset!');
+    updateLikeDisplay();
+}
+
+// Bisa dipanggil dari console: resetLikes()
+</script>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>E-Modul Interaktif Berbasis RME</h3>
+                    <p>Platform pembelajaran mudah dan menyenangkan.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>📧 juanobed016@gmail.com</li>
+                        <li>📱 +62 852-1597-3862</li>
+                        <li>📍 Ambon, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Juanobed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Detail -->
+    <div class="modal" id="detailModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+    </div>
+    </div>
+
+    <!-- Sebelum </body> -->
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+<script>
+// Firebase Configuration
+const firebaseConfig = {
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+    databaseURL: "https://YOUR_PROJECT_ID.firebaseio.com",
+    projectId: "YOUR_PROJECT_ID",
+    storageBucket: "YOUR_PROJECT_ID.appspot.com",
+    messagingSenderId: "YOUR_SENDER_ID",
+    appId: "YOUR_APP_ID"
+};
+
+// Initialize Firebase
+firebase.initializeApp(firebaseConfig);
+const database = firebase.database();
+</script>
+
+<script src="stats-firebase.js"></script>
+    </body>
+    </html>
